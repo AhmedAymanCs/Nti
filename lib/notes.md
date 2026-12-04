@@ -17,7 +17,7 @@ print('Length: ${name.length}'); // للتعبيرات استخدم {}
 | `List` | Array |
 | `Set` | Linked List |
 
-> ⚠️ **ملحوظة:** الـ `Set` في Dart مبني فعليًا على **Hash Table** (الـ default هو `LinkedHashSet`)، فالأفضل تراجع النقطة دي مع المدرب.
+> ⚠️ **ملحوظة:** الـ `Set` في Dart مبني فعليًا على **Hash Table** (الـ default هو `LinkedHashSet`)، 
 
 ### Removing Duplicates
 - `list.toSet()` بتحول الـ List إلى Set، وبالتالي بتمسح العناصر المكررة
