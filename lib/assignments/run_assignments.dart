@@ -1,7 +1,7 @@
 import 'package:dart_package_1/assignments/session2.dart';
 import 'package:dart_package_1/constants/clothing_items.dart';
 
-void taskRunner() {
+void assignmentRunner() {
   print('Without discount:');
   Assignment2.calcTotalPrice(ClothingItems.withoutDiscount);
   print('\n////////////////////////////////\n\nWith discount:');
