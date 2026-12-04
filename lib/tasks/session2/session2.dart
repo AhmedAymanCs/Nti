@@ -96,6 +96,11 @@ class Session2Tasks {
 
   // Task 6: Nullable return type
   int? getProductPrice(String productName) {
-    return productName == 'Phone' ? 8000 : null;
+    // return productName == 'Phone' ? 8000 : null;
+    if (productName == 'Phone') {
+      return 8000;
+    } else {
+      return null;
+    }
   }
 }
