@@ -1,13 +1,10 @@
-Static Type And run time type
+# NTI Tasks & Assignments
 
-$ name of sign interpolition
+Repository containing all tasks, assignments, and practical projects completed during my training at the **National Telecommunication Institute (NTI)**.
 
-set مبنيه علي اللينكد ليست 
-list مبنيه علي array
+## 📂 Structure
+- Each folder represents a task or assignment
+- Every folder includes the source code and any notes needed to run it
 
-
-list.toSet بتمسح التكرار وبتحول الليست ل set
-
-
-
-  data['city'] = 'cairo';    لو عاوز احفظ في الماب قيمة جديدة بمفتاح جديد 
+## 🛠 Technologies
+Dart - Flutter
