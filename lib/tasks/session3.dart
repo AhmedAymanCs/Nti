@@ -1,1 +1,0 @@
-class Session3Tasks {}
