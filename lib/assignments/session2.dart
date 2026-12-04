@@ -7,7 +7,7 @@ class Assignment2 {
       print(
         'Price of ${item['quantity']} ${item['name']}: \$${pricePerItem.toStringAsFixed(2)}',
       );
-      totalPrice += pricePerItem; //calculate total price of all items
+      totalPrice += pricePerItem; // Calculate total price of all items
     }
     print('Total price of all items: \$${totalPrice.toStringAsFixed(2)}');
     if (totalPrice > 80) {
