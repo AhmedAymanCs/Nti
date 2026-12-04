@@ -4,6 +4,8 @@ import 'package:dart_package_1/assignments/base.dart';
 import 'package:dart_package_1/tasks/base.dart';
 
 void main() {
-  // Assignments.assignmentRunner();
-  Tasks.taskRunner();
+  final tasks = Tasks();
+  final assignments = Assignments();
+  assignments.assignmentRunner();
+  tasks.taskRunner();
 }

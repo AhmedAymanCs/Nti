@@ -1,6 +1,6 @@
 class Session2Tasks {
   // Task 1: Lists (access, add, remove)
-  static void listBasicsTask() {
+  void listBasicsTask() {
     List<int> nums = [1, 2, 3, 4];
     List<String> names = ['Ali', 'Omar', 'Sara'];
     print("First ${nums[0]}  Last :${nums[nums.length - 1]}");
@@ -11,7 +11,7 @@ class Session2Tasks {
   }
 
   // Task 2: Set (remove duplicates) & Map (add new key)
-  static void setAndMapTask() {
+  void setAndMapTask() {
     List<int> nums = [1, 2, 3, 3];
 
     Set<int> set = nums.toSet();
@@ -31,7 +31,7 @@ class Session2Tasks {
   }
 
   // Task 3: Find the highest price in a Map
-  static void maxProductPriceTask() {
+  void maxProductPriceTask() {
     Map<String, int> products = {
       'Laptop': 15000,
       'Phone': 8000,
@@ -49,16 +49,16 @@ class Session2Tasks {
   }
 
   // Task 4: Functions (print info & filter even numbers)
-  static void functionsTask() {
+  void functionsTask() {
     printInfo("Ahmed", 26);
     print(getEvenNumbers([1, 2, 3, 4]));
   }
 
-  static void printInfo(String name, int age) {
+  void printInfo(String name, int age) {
     print('Name : $name \n Age: $age');
   }
 
-  static List<int> getEvenNumbers(List<int> nums) {
+  List<int> getEvenNumbers(List<int> nums) {
     List<int> evenNums = [];
     for (int num in nums) {
       if (num % 2 == 0) {
@@ -69,7 +69,7 @@ class Session2Tasks {
   }
 
   // Task 5: Filtering with where()
-  static void filterWithWhereTask() {
+  void filterWithWhereTask() {
     List<String> names = ['Ali', 'Omar', 'Ahmed', 'Sara', 'Anwar'];
     List<String> namesStartingWithA = names
         .where((name) => name.startsWith('A'))
@@ -95,7 +95,7 @@ class Session2Tasks {
   }
 
   // Task 6: Nullable return type
-  static int? getProductPrice(String productName) {
+  int? getProductPrice(String productName) {
     return productName == 'Phone' ? 8000 : null;
   }
 }
