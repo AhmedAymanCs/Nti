@@ -1,5 +1,5 @@
 class Assignment2 {
-  static void calcTotalPrice(List<Map<String, dynamic>> items) {
+  void calcTotalPrice(List<Map<String, dynamic>> items) {
     double totalPrice = 0.0;
     for (var item in items) {
       double pricePerItem =
