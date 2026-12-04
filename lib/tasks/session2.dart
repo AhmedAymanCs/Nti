@@ -1,5 +1,6 @@
 class Session2Tasks {
-  static void firstTaskSession2() {
+  // Task 1: Lists (access, add, remove)
+  static void listBasicsTask() {
     List<int> nums = [1, 2, 3, 4];
     List<String> names = ['Ali', 'Omar', 'Sara'];
     print("First ${nums[0]}  Last :${nums[nums.length - 1]}");
@@ -9,7 +10,8 @@ class Session2Tasks {
     print('Names : $names');
   }
 
-  static void secondTaskSession2() {
+  // Task 2: Set (remove duplicates) & Map (add new key)
+  static void setAndMapTask() {
     List<int> nums = [1, 2, 3, 3];
 
     Set<int> set = nums.toSet();
@@ -24,52 +26,55 @@ class Session2Tasks {
 
     print(data);
 
-    data['city'] = 'cairo';
+    data['city'] = 'Cairo';
     print(data);
   }
 
-  static void thirdTaskSession2() {
+  // Task 3: Find the highest price in a Map
+  static void maxProductPriceTask() {
     Map<String, int> products = {
       'Laptop': 15000,
       'Phone': 8000,
-      'HeadPhones': 1200,
+      'Headphones': 1200,
       'Keyboard': 600,
     };
     int maxPrice = 0;
-    for (int i in products.values) {
-      if (i > maxPrice) {
-        maxPrice = i;
+    for (int price in products.values) {
+      if (price > maxPrice) {
+        maxPrice = price;
       }
     }
 
     print(maxPrice);
   }
 
-  static void fourthTaskSession2() {
+  // Task 4: Functions (print info & filter even numbers)
+  static void functionsTask() {
     printInfo("Ahmed", 26);
-    print(catchEven([1, 2, 3, 4]));
+    print(getEvenNumbers([1, 2, 3, 4]));
   }
 
   static void printInfo(String name, int age) {
     print('Name : $name \n Age: $age');
   }
 
-  static List<int> catchEven(List<int> nums) {
+  static List<int> getEvenNumbers(List<int> nums) {
     List<int> evenNums = [];
-    for (int i in nums) {
-      if (i % 2 == 0) {
-        evenNums.add(i);
+    for (int num in nums) {
+      if (num % 2 == 0) {
+        evenNums.add(num);
       }
     }
     return evenNums;
   }
 
-  static void lastTaskSession2() {
+  // Task 5: Filtering with where()
+  static void filterWithWhereTask() {
     List<String> names = ['Ali', 'Omar', 'Ahmed', 'Sara', 'Anwar'];
-    List<String> filteredNames = names
-        .where((item) => item.startsWith('A'))
+    List<String> namesStartingWithA = names
+        .where((name) => name.startsWith('A'))
         .toList();
-    print(filteredNames);
+    print(namesStartingWithA);
 
     List<int> numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
     List<int> greaterThanFive = numbers.where((number) => number > 5).toList();
@@ -82,10 +87,15 @@ class Session2Tasks {
       {'name': 'Ahmed', 'score': 90},
     ];
 
-    List<Map<String, dynamic>> passedsStudents = students
+    List<Map<String, dynamic>> passedStudents = students
         .where((student) => student['score'] >= 50)
         .toList();
 
-    print(passedsStudents);
+    print(passedStudents);
+  }
+
+  // Task 6: Nullable return type
+  static int? getProductPrice(String productName) {
+    return productName == 'Phone' ? 8000 : null;
   }
 }
