@@ -1,18 +1,47 @@
 class Book {
   String _title;
   String _author;
-  int year;
-  int availableCopies;
-  Book(this._title, this._author, this.year, this.availableCopies);
+  int? year;
+  int availableCopies = 1;
+  Book(
+    this._title,
+    this._author,
+    this.year,
+    this.availableCopies,
+  ); //Positional Constructor for full book details
 
-  set title(String title) {
-    _title = title;
-  }
+  Book.basic(
+    this._title,
+    this._author, {
+    int year = 0,
+    int availableCopies = 1,
+  }); //Named Constructor for basic book details
 
-  set author(String author) {
-    _author = author;
+  // Getter and Setter for title
+  set setTitle(String title) {
+    title.trim().isNotEmpty ? _title = title : print("Title cannot be empty.");
   }
 
   String get getTitle => _title;
+
+  // Getter and Setter for author
+  set setAuthor(String author) {
+    author.trim().isNotEmpty
+        ? _author = author
+        : print("Author cannot be empty.");
+  }
+
   String get getAuthor => _author;
+
+  void decreaseAvailableCopies() {
+    if (availableCopies > 0) {
+      availableCopies--;
+    } else {
+      print("No available copies to decrease.");
+    }
+  }
+
+  void increaseAvailableCopies() {
+    availableCopies++;
+  }
 }

@@ -6,7 +6,7 @@ import 'package:dart_package_1/tasks/session3/student.dart';
 
 void main() {
   final tasks = Tasks();
-  //final assignments = Assignments();
-  // assignments.assignmentRunner();
+  final assignments = Assignments();
+  assignments.assignmentRunner();
   // tasks.taskRunner();
 }

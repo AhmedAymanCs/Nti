@@ -1,3 +1,5 @@
+import 'package:dart_package_1/assignments/session3/library_mangment/book.dart';
+
 class User {
   String name;
   int id;
@@ -5,6 +7,43 @@ class User {
 }
 
 class Student extends User {
-  int borrowedBooks;
+  List<Book> borrowedBooks;
   Student(super.name, super.id, this.borrowedBooks);
+
+  List<Book> borrowBook(Book book, List<Book> books) {
+    borrowedBooks.add(book);
+    for (var item in books) {
+      if (item == book) {
+        item.decreaseAvailableCopies();
+      }
+    }
+    return books;
+  }
+
+  void returnBook(String title, List<Book> books) {
+    if (borrowedBooks.isNotEmpty) {
+      borrowedBooks.removeWhere((item) => item.getTitle == title);
+      for (var item in books) {
+        if (item.getTitle == title) {
+          item.increaseAvailableCopies();
+        }
+      }
+    } else {
+      print("No borrowed books to return.");
+    }
+  }
+}
+
+class Librarian extends User {
+  Librarian(super.name, super.id);
+
+  List<Book> addBook(Book newBook, List<Book> booksList) {
+    booksList.add(newBook);
+    return booksList;
+  }
+
+  List<Book> removeBook(String title, List<Book> booksList) {
+    booksList.removeWhere((item) => item.getTitle == title);
+    return booksList;
+  }
 }
