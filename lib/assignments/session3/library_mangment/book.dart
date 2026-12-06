@@ -13,6 +13,6 @@ class Book {
     _author = author;
   }
 
-  String get title => _title;
-  String get author => _author;
+  String get getTitle => _title;
+  String get getAuthor => _author;
 }

@@ -1,4 +1,4 @@
-// ignore_for_file: unused_import
+// ignore_for_file: unused_import, unused_local_variable
 
 import 'package:dart_package_1/assignments/base.dart';
 import 'package:dart_package_1/tasks/base.dart';

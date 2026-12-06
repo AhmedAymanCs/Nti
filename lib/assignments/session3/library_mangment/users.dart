@@ -1,4 +1,8 @@
-import 'package:dart_package_1/assignments/session3/library_mangment/user.dart';
+class User {
+  String name;
+  int id;
+  User(this.name, this.id);
+}
 
 class Student extends User {
   int borrowedBooks;
