@@ -1,4 +1,4 @@
-import 'package:dart_package_1/assignments/session2.dart';
+import 'package:dart_package_1/assignments/session2/session2.dart';
 import 'package:dart_package_1/constants/clothing_items.dart';
 
 class Assignments {
