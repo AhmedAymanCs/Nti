@@ -1,5 +1,5 @@
-import 'package:dart_package_1/assignments/session3/models/book.dart';
-import 'package:dart_package_1/assignments/session3/models/users.dart';
+import 'package:dart_package_1/assignments/session3/library_system_mangment/models/book.dart';
+import 'package:dart_package_1/assignments/session3/library_system_mangment/models/users.dart';
 
 class Data {
   late List<Student> students;
