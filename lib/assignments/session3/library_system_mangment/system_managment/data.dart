@@ -12,7 +12,7 @@ class Data {
   }
   //Data for students
   Student? getStudentById(int id) {
-    for (var student in students) {
+    for (Student student in students) {
       if (student.id == id) {
         return student;
       }
@@ -43,7 +43,7 @@ class Data {
 
   //Data for librarians
   Librarian? getLibrarianById(int id) {
-    for (var librarian in librarian) {
+    for (Librarian librarian in librarian) {
       if (librarian.id == id) {
         return librarian;
       }
@@ -58,7 +58,7 @@ class Data {
 
   //Data for books
   Book? getBookByTitle(String title, List<Book> books) {
-    for (var book in books) {
+    for (Book book in books) {
       if (book.getTitle == title) {
         return book;
       }

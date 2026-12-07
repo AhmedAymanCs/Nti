@@ -11,7 +11,7 @@ class Student extends User {
   Student(super.name, super.id, this.borrowedBooks);
 
   List<Book> borrowBook(String title, List<Book> books) {
-    for (var item in books) {
+    for (Book item in books) {
       if (item.getTitle == title) {
         borrowedBooks.add(item);
         item.decreaseAvailableCopies();
@@ -23,7 +23,7 @@ class Student extends User {
   List<Book> returnBook(String title, List<Book> books) {
     if (borrowedBooks.isNotEmpty) {
       borrowedBooks.removeWhere((item) => item!.getTitle == title);
-      for (var item in books) {
+      for (Book item in books) {
         if (item.getTitle == title) {
           item.increaseAvailableCopies();
         }
