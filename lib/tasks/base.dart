@@ -10,13 +10,6 @@ class Tasks {
   //  Session2Tasks session2Tasks = Session2Tasks();
 
   void taskRunner() {
-    Dog dog = Dog("Buddy");
-    Bird bird = Bird("Tweety");
-    Fish fish = Fish("Nemo");
-
-    dog.walk(dog.name);
-    bird.fly(bird.name);
-    bird.walk(bird.name);
-    fish.swim(fish.name);
+    PetManagment.run();
   }
 }
