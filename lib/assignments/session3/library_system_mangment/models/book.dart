@@ -2,7 +2,7 @@ class Book {
   String _title;
   String _author;
   int? year;
-  int availableCopies = 1;
+  int availableCopies = 0;
   Book(
     this._title,
     this._author,
@@ -14,7 +14,7 @@ class Book {
     this._title,
     this._author, {
     int year = 0,
-    int availableCopies = 1,
+    int availableCopies = 0,
   }); //Named Constructor for basic book details
 
   // Getter and Setter for title
@@ -32,7 +32,7 @@ class Book {
   }
 
   String get getAuthor => _author;
-
+  // decrease available copies
   void decreaseAvailableCopies() {
     if (availableCopies > 0) {
       availableCopies--;
@@ -41,6 +41,7 @@ class Book {
     }
   }
 
+  // increase available copies
   void increaseAvailableCopies() {
     availableCopies++;
   }
