@@ -10,10 +10,10 @@ class Student extends User {
   List<Book?> borrowedBooks;
   Student(super.name, super.id, this.borrowedBooks);
 
-  List<Book> borrowBook(Book book, List<Book> books) {
-    borrowedBooks.add(book);
+  List<Book> borrowBook(String title, List<Book> books) {
     for (var item in books) {
-      if (item == book) {
+      if (item.getTitle == title) {
+        borrowedBooks.add(item);
         item.decreaseAvailableCopies();
       }
     }

@@ -5,7 +5,7 @@ class Report {
     print("Books in the Library:");
     for (var book in data.books) {
       print(
-        "Title: ${book.getTitle}, Author: ${book.getAuthor}, Year: ${book.year}, Available Copies: ${book.availableCopies}",
+        "Title: ${book.getTitle}, Author: ${book.getAuthor}, Year: ${book.year ?? 'Unkown'}, Available Copies: ${book.availableCopies}",
       );
     }
     print("\nStudents in the Library:");
