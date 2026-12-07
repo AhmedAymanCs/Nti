@@ -12,7 +12,7 @@ class Report {
   }
 
   // show full report of the library data including books, students, and users
-  void show(Data data) {
+  void show(Data data, {bool showLibrarians = true}) {
     // Display the report of the books
     print("\nBooks in the Library:");
     for (Book book in data.books) {
@@ -30,10 +30,12 @@ class Report {
         "Name: ${student.name}, ID: ${student.id}, Borrowed Books: $borrowedBooksTitles",
       );
     }
-    // Display the report of librarians
-    print("\nLibrarians in the Library:");
-    for (Librarian user in data.librarian) {
-      print("Name: ${user.name}, ID: ${user.id}");
+    if (showLibrarians) {
+      // Display the report of librarians
+      print("\nLibrarians in the Library:");
+      for (Librarian user in data.librarian) {
+        print("Name: ${user.name}, ID: ${user.id}");
+      }
     }
   }
 }

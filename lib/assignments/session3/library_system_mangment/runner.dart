@@ -46,6 +46,9 @@ class Assignment3 {
       title: 'Clean Code',
     );
     print('\nData after edit :');
-    report.show(data); //show data after edit
+    report.show(
+      data,
+      showLibrarians: false,
+    ); //show data after edit without librarians
   }
 }
