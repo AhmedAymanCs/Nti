@@ -1,8 +1,8 @@
-import 'package:dart_package_1/assignments/session3/data.dart';
-import 'package:dart_package_1/assignments/session3/library_mangment/book.dart';
-import 'package:dart_package_1/assignments/session3/library_mangment/report.dart';
-import 'package:dart_package_1/assignments/session3/library_mangment/users.dart';
-import 'package:dart_package_1/assignments/session3/system_managment.dart';
+import 'package:dart_package_1/assignments/session3/system_managment/data.dart';
+import 'package:dart_package_1/assignments/session3/models/book.dart';
+import 'package:dart_package_1/assignments/session3/models/report.dart';
+import 'package:dart_package_1/assignments/session3/models/users.dart';
+import 'package:dart_package_1/assignments/session3/system_managment/system_managment.dart';
 
 class Assignment3 {
   void run() {
