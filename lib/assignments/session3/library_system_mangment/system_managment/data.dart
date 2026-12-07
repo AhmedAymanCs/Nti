@@ -69,16 +69,25 @@ class Data {
 
   List<Book> getFakeBooks() {
     return [
-      Book('Clean Code', 'Robert C. Martin', 3, 2008),
-      Book('The Pragmatic Programmer', 'Andrew Hunt', 2, 1999),
-      Book('Design Patterns', 'Erich Gamma', 4, 1994),
-      Book('Refactoring', 'Martin Fowler', 2, 1999),
-      Book('Introduction to Algorithms', 'Thomas H. Cormen', 5, 2009),
-      Book('Dart Apprentice', 'Jonathan Sande', 3, 2022),
-      Book('The Mythical Man-Month', 'Fred Brooks', 1, 1975),
-      Book.basic('Code Complete', 'Steve McConnell', availableCopies: 2),
-      Book('Head First Java', 'Kathy Sierra', 3, 2005),
-      Book.basic('Flutter in Action', 'Eric Windmill'), // named constructor
+      Book('Clean Code', 'Robert C. Martin', 2008, 3),
+      Book('The Pragmatic Programmer', 'Andrew Hunt', 1999, 2),
+      Book('Design Patterns', 'Erich Gamma', 1994, 4),
+      Book('Refactoring', 'Martin Fowler', 1999, 2),
+      Book('Introduction to Algorithms', 'Thomas H. Cormen', 2009, 5),
+      Book('Dart Apprentice', 'Jonathan Sande', 2022, 3),
+      Book('The Mythical Man-Month', 'Fred Brooks', 1975, 1),
+      Book.basic(
+        'Code Complete',
+        'Steve McConnell',
+        inputYear: 1999,
+        inputAvailableCopies: 2,
+      ),
+      Book('Head First Java', 'Kathy Sierra', 2005, 3),
+      Book.basic(
+        'Flutter in Action',
+        'Eric Windmill',
+        inputAvailableCopies: 3,
+      ), // named constructor
       Book.basic('Learning Python', 'Mark Lutz'),
     ];
   }

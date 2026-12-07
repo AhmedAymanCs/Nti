@@ -17,7 +17,7 @@ class Report {
     print("\nBooks in the Library:");
     for (Book book in data.books) {
       print(
-        "Title: ${book.getTitle}, Author: ${book.getAuthor}, Year: ${book.year ?? 'Unkown'}, Available Copies: ${book.availableCopies}",
+        "Title: ${book.getTitle}, Author: ${book.getAuthor}, Year: ${book.year ?? 'Unkown'}, Available Copies: ${book.availableCopies == 0 ? 'Unkwon' : book.availableCopies}",
       );
     }
     // Display the report of the students

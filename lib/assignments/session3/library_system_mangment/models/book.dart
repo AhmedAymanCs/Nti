@@ -13,9 +13,12 @@ class Book {
   Book.basic(
     this._title,
     this._author, {
-    int year = 0,
-    int availableCopies = 0,
-  }); //Named Constructor for basic book details
+    int? inputYear,
+    int? inputAvailableCopies,
+  }) {
+    year = inputYear;
+    availableCopies = inputAvailableCopies ?? 0;
+  } //Named Constructor for basic book details
 
   // Getter and Setter for title
   set setTitle(String title) {
