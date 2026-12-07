@@ -57,13 +57,14 @@ class Data {
   }
 
   //Data for books
-  Book getBookByTitle(String title, List<Book> books) {
+  Book? getBookByTitle(String title, List<Book> books) {
     for (var book in books) {
       if (book.getTitle == title) {
         return book;
       }
     }
-    throw Exception('Book not found');
+    print('Book with title "$title" not found');
+    return null;
   }
 
   List<Book> getFakeBooks() {

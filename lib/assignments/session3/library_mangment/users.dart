@@ -7,7 +7,7 @@ class User {
 }
 
 class Student extends User {
-  List<Book> borrowedBooks;
+  List<Book?> borrowedBooks;
   Student(super.name, super.id, this.borrowedBooks);
 
   List<Book> borrowBook(Book book, List<Book> books) {
@@ -20,9 +20,9 @@ class Student extends User {
     return books;
   }
 
-  void returnBook(String title, List<Book> books) {
+  List<Book> returnBook(String title, List<Book> books) {
     if (borrowedBooks.isNotEmpty) {
-      borrowedBooks.removeWhere((item) => item.getTitle == title);
+      borrowedBooks.removeWhere((item) => item!.getTitle == title);
       for (var item in books) {
         if (item.getTitle == title) {
           item.increaseAvailableCopies();
@@ -31,6 +31,7 @@ class Student extends User {
     } else {
       print("No borrowed books to return.");
     }
+    return books;
   }
 }
 
