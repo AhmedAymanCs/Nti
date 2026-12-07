@@ -6,17 +6,21 @@ import 'package:dart_package_1/assignments/session3/library_system_mangment/syst
 
 class Assignment3 {
   void run() {
+    Report report = Report();
     Data data = Data();
     SystemManagment system = SystemManagment();
-    Librarian librarian = data.getLibrarianById(1) ?? Librarian('Not Found', 0);
+    Librarian librarian =
+        data.getLibrarianById(1) ??
+        Librarian('Not Found', 0); //get librarian by id 1
     Student student3 =
         data.getStudentById(3) ??
-        Student('Not Found', 0, []); //name match with id
+        Student('Not Found', 0, []); //get student by id 3
     Student student1 =
         data.getStudentById(1) ??
-        Student('Not Found', 0, []); //name match with id
+        Student('Not Found', 0, []); //get student by id 1
     print('Data before edit :');
-    Report.show(data);
+
+    report.show(data); //show data before edit
 
     // test librarian system
     system.librarianAddBook(
@@ -42,6 +46,6 @@ class Assignment3 {
       title: 'Clean Code',
     );
     print('\nData after edit :');
-    Report.show(data);
+    report.show(data); //show data after edit
   }
 }
