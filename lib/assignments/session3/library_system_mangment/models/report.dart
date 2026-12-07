@@ -27,7 +27,7 @@ class Report {
         student.borrowedBooks,
       );
       print(
-        "Name: ${student.name}, ID: ${student.id}, Borrowed Books: $borrowedBooksTitles",
+        "Name: ${student.name}, ID: ${student.id}, Number of borrowed books :${student.borrowedBooks.length}, Borrowed Books: $borrowedBooksTitles",
       );
     }
     if (showLibrarians) {
