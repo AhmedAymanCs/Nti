@@ -1,7 +1,8 @@
 import 'package:dart_package_1/assignments/session4/core/enums.dart';
 import 'package:dart_package_1/assignments/session4/models/patient.dart';
+import 'package:dart_package_1/assignments/session4/print_info.dart';
 
-class Doctor {
+class Doctor implements PrintInfo {
   int _id;
   String _name;
   Specialization _specialization;
@@ -29,4 +30,11 @@ class Doctor {
   String get getDocName => _name;
   Specialization get getDocspecialization => _specialization;
   List<Patient> get getDocPatient => _patients;
+
+  @override
+  void printInfo() {
+    print(
+      'Doctor ID :$_id\nDoctor Name :$_name\nDoctor Specialization :$_specialization\nDoctor Patients :$_patients',
+    );
+  }
 }
