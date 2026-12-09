@@ -1,9 +1,11 @@
 // ignore_for_file: unused_local_variable
 
+import 'package:dart_package_1/assignments/session4/core/constants.dart';
 import 'package:dart_package_1/assignments/session4/data.dart';
 import 'package:dart_package_1/assignments/session4/models/doctor.dart';
 import 'package:dart_package_1/assignments/session4/models/hospital.dart';
 import 'package:dart_package_1/assignments/session4/models/patient.dart';
+import 'package:dart_package_1/assignments/session4/models/surgeon.dart';
 
 class Assignment4 {
   static void run() {
@@ -13,29 +15,38 @@ class Assignment4 {
       data.dummyPatientData,
       data.dummpySurgeoyData,
     );
-    int indexOfobject1 = 0;
-    int indexOfobject2 = 1;
+
     List<Doctor> docEmp = hospital.getDoctorsData;
     List<Patient> patientEmp = hospital.getPatientsData;
+    List<Surgeon> surgeonEmp = hospital.getSurgeonData;
     Doctor doc1 = Doctor(
-      id: docEmp[indexOfobject1].getDocId,
-      name: docEmp[indexOfobject1].getDocName,
-      specialization: docEmp[indexOfobject1].getDocSpecialization,
-      patients: docEmp[indexOfobject1].getDocPatient,
+      id: docEmp[Constants.firstIndex].getDocId,
+      name: docEmp[Constants.firstIndex].getDocName,
+      specialization: docEmp[Constants.firstIndex].getDocSpecialization,
+      patients: docEmp[Constants.firstIndex].getDocPatients,
     );
     Doctor doc2 = Doctor(
-      id: docEmp[indexOfobject2].getDocId,
-      name: docEmp[indexOfobject2].getDocName,
-      specialization: docEmp[indexOfobject2].getDocSpecialization,
-      patients: docEmp[indexOfobject2].getDocPatient,
+      id: docEmp[Constants.firstIndex].getDocId,
+      name: docEmp[Constants.firstIndex].getDocName,
+      specialization: docEmp[Constants.firstIndex].getDocSpecialization,
+      patients: docEmp[Constants.firstIndex].getDocPatients,
     );
     Patient patient1 = Patient(
-      id: patientEmp[indexOfobject1].getPatientId,
-      age: patientEmp[indexOfobject1].getPatientAge,
-      name: patientEmp[indexOfobject1].getPatientName,
-      medHistory: patientEmp[indexOfobject1].getPatientMedHistory,
+      id: patientEmp[Constants.firstIndex].getPatientId,
+      age: patientEmp[Constants.firstIndex].getPatientAge,
+      name: patientEmp[Constants.firstIndex].getPatientName,
+      medHistory: patientEmp[Constants.firstIndex].getPatientMedHistory,
+    );
+
+    Surgeon surgeon1 = Surgeon(
+      id: surgeonEmp[Constants.firstIndex].getDocId,
+      name: surgeonEmp[Constants.firstIndex].getDocName,
+      specialization: surgeonEmp[Constants.firstIndex].getDocSpecialization,
+      patients: surgeonEmp[Constants.firstIndex].getDocPatients,
     );
     doc1.printInfo();
     patient1.printInfo();
+    hospital.printInfo();
+    surgeon1.performSurgery(surgeon1.getDocName);
   }
 }

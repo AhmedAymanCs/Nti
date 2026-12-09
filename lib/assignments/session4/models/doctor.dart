@@ -39,7 +39,7 @@ class Doctor implements PrintInfo {
   int get getDocId => _id;
   String get getDocName => _name;
   Specialization get getDocSpecialization => _specialization;
-  List<Patient> get getDocPatient => _patients;
+  List<Patient> get getDocPatients => _patients;
 
   @override
   void printInfo() {
