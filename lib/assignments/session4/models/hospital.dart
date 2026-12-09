@@ -1,6 +1,6 @@
 import 'package:dart_package_1/assignments/session4/models/doctor.dart';
 import 'package:dart_package_1/assignments/session4/models/patient.dart';
-import 'package:dart_package_1/assignments/session4/print_info.dart';
+import 'package:dart_package_1/assignments/session4/core/print_info.dart';
 
 class Hospital implements PrintInfo {
   List<Patient> _patients;

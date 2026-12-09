@@ -1,6 +1,6 @@
 import 'package:dart_package_1/assignments/session4/core/enums.dart';
 import 'package:dart_package_1/assignments/session4/models/patient.dart';
-import 'package:dart_package_1/assignments/session4/print_info.dart';
+import 'package:dart_package_1/assignments/session4/core/print_info.dart';
 
 class Doctor implements PrintInfo {
   int _id;
