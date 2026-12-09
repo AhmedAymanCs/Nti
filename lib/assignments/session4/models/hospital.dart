@@ -1,7 +1,8 @@
 import 'package:dart_package_1/assignments/session4/models/doctor.dart';
 import 'package:dart_package_1/assignments/session4/models/patient.dart';
+import 'package:dart_package_1/assignments/session4/print_info.dart';
 
-class Hospital {
+class Hospital implements PrintInfo {
   List<Patient> _patients;
   List<Doctor> _doctors;
 
@@ -17,4 +18,9 @@ class Hospital {
 
   List<Doctor> get getDoctorsData => _doctors;
   List<Patient> get getPatientsData => _patients;
+
+  @override
+  void printInfo() {
+    print('Doctors :$_doctors\nPatients :$_patients');
+  }
 }
