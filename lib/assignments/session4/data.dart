@@ -75,7 +75,7 @@ class HospitalData {
       ),
       Doctor(
         id: 2,
-        name: 'Dr. Mona Adel',
+        name: 'Dr. Shimaa Elkamash',
         specialization: Specialization.pediatrics,
         patients: [patients[1]],
       ),

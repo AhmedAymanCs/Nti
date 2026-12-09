@@ -31,6 +31,21 @@ class Hospital implements PrintInfo {
 
   @override
   void printInfo() {
-    print('Doctors :$_doctors\nPatients :$_patients');
+    final doctorsInfo = _doctors.isEmpty
+        ? 'No doctors'
+        : _doctors
+              .map(
+                (d) =>
+                    '\n  - [${d.getDocId}] ${d.getDocName} (${d.getDocSpecialization.name})',
+              )
+              .join();
+
+    final patientsInfo = _patients.isEmpty
+        ? 'No patients'
+        : _patients
+              .map((p) => '\n  - [${p.getPatientId}] ${p.getPatientName}')
+              .join();
+
+    print('Doctors :$doctorsInfo\nPatients :$patientsInfo');
   }
 }
