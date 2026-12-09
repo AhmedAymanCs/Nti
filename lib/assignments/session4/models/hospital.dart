@@ -1,1 +1,20 @@
-class Hospital {}
+import 'package:dart_package_1/assignments/session4/models/doctor.dart';
+import 'package:dart_package_1/assignments/session4/models/patient.dart';
+
+class Hospital {
+  List<Patient> _patients;
+  List<Doctor> _doctors;
+
+  Hospital(this._doctors, this._patients);
+
+  set setDoctorsData(List<Doctor> doctors) {
+    _doctors = doctors;
+  }
+
+  set setPatientsData(List<Patient> patients) {
+    _patients = patients;
+  }
+
+  List<Doctor> get getDoctorsData => _doctors;
+  List<Patient> get getPatientsData => _patients;
+}
