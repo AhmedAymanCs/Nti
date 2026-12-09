@@ -5,12 +5,11 @@ class LibraryData {
   late List<Student> students;
   late List<Librarian> librarian;
   late List<Book> books;
-  void libraryData() {
+  LibraryData() {
     books = getFakeBooks();
     librarian = getLibrarianLibraryData();
     students = getStudentLibraryData(books);
   }
-
   //LibraryData for students
   Student? getStudentById(int id) {
     for (Student student in students) {
