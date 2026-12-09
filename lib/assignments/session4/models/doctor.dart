@@ -1,4 +1,4 @@
-import 'package:dart_package_1/assignments/session4/models/enums.dart';
+import 'package:dart_package_1/assignments/session4/enums.dart';
 import 'package:dart_package_1/assignments/session4/models/patient.dart';
 
 class Doctor {
