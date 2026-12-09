@@ -1,6 +1,7 @@
 import 'package:dart_package_1/assignments/session4/models/medical_history.dart';
+import 'package:dart_package_1/assignments/session4/print_info.dart';
 
-class Patient {
+class Patient implements PrintInfo {
   int _id;
   String _name;
   int _age;
@@ -27,4 +28,11 @@ class Patient {
   String get getPatientName => _name;
   int get getPatientAge => _age;
   List<MedicalHistory> get getPatientMedHistory => _medHistory;
+
+  @override
+  void printInfo() {
+    print(
+      'Patient ID :$_id\nPatient Name :$_name\nPatient age :$_age\nMedicalHistory :$_medHistory',
+    );
+  }
 }
