@@ -5,7 +5,15 @@ class Patient implements PrintInfo {
   String _name;
   int _age;
   List<MedicalHistory> _medHistory;
-  Patient(this._id, this._age, this._name, this._medHistory);
+  Patient({
+    required int id,
+    required int age,
+    required String name,
+    List<MedicalHistory>? medHistory,
+  }) : _id = id,
+       _age = age,
+       _name = name,
+       _medHistory = medHistory ?? [];
 
   set setPatientId(int id) {
     _id = id;
@@ -30,8 +38,15 @@ class Patient implements PrintInfo {
 
   @override
   void printInfo() {
+    final history = _medHistory.isEmpty
+        ? 'No medical history'
+        : _medHistory.map((h) => '\n  - $h').join();
+
     print(
-      'Patient ID :$_id\nPatient Name :$_name\nPatient age :$_age\nMedicalHistory :$_medHistory',
+      'Patient ID :$_id\n'
+      'Patient Name :$_name\n'
+      'Patient age :$_age\n'
+      'MedicalHistory :$history',
     );
   }
 }

@@ -14,37 +14,52 @@ class HospitalData {
   }
   List<Patient> getDummyPatients() {
     return [
-      Patient(1, 35, 'Ahmed Ali', [
-        MedicalHistory(
-          'Diabetes Type 2',
-          'Metformin',
-          DateTime(2021, 3, 15),
-          true,
-        ),
-        MedicalHistory(
-          'Flu',
-          'Rest + Paracetamol',
-          DateTime(2024, 1, 10),
-          false,
-        ),
-      ]),
-      Patient(2, 28, 'Sara Hassan', [
-        MedicalHistory('Asthma', 'Inhaler', DateTime(2019, 7, 2), true),
-      ]),
-      Patient(3, 52, 'Omar Khaled', [
-        MedicalHistory(
-          'Hypertension',
-          'Amlodipine',
-          DateTime(2020, 11, 20),
-          true,
-        ),
-        MedicalHistory(
-          'Broken arm',
-          'Cast for 6 weeks',
-          DateTime(2023, 5, 8),
-          false,
-        ),
-      ]),
+      Patient(
+        id: 1,
+        age: 35,
+        name: 'Ahmed Ali',
+        medHistory: [
+          MedicalHistory(
+            'Diabetes Type 2',
+            'Metformin',
+            DateTime(2021, 3, 15),
+            true,
+          ),
+          MedicalHistory(
+            'Flu',
+            'Rest + Paracetamol',
+            DateTime(2024, 1, 10),
+            false,
+          ),
+        ],
+      ),
+      Patient(
+        id: 2,
+        age: 28,
+        name: 'Sara Hassan',
+        medHistory: [
+          MedicalHistory('Asthma', 'Inhaler', DateTime(2019, 7, 2), true),
+        ],
+      ),
+      Patient(
+        id: 3,
+        age: 52,
+        name: 'Omar Khaled',
+        medHistory: [
+          MedicalHistory(
+            'Hypertension',
+            'Amlodipine',
+            DateTime(2020, 11, 20),
+            true,
+          ),
+          MedicalHistory(
+            'Broken arm',
+            'Cast for 6 weeks',
+            DateTime(2023, 5, 8),
+            false,
+          ),
+        ],
+      ),
     ];
   }
 

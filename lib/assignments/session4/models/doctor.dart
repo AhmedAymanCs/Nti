@@ -43,8 +43,15 @@ class Doctor implements PrintInfo {
 
   @override
   void printInfo() {
+    final patientsNames = _patients.isEmpty
+        ? 'No patients'
+        : _patients.map((p) => '${p.getPatientName}  ID : ${p.getPatientId}\n');
+
     print(
-      'Doctor ID :$_id\nDoctor Name :$_name\nDoctor Specialization :$_specialization\nDoctor Patients :$_patients',
+      'Doctor ID :$_id\n'
+      'Doctor Name :$_name\n'
+      'Doctor Specialization :${_specialization.name}\n'
+      'Doctor Patients :$patientsNames',
     );
   }
 }
