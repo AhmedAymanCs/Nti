@@ -5,7 +5,7 @@ abstract class Employee {
     id = inputId;
     name = inputName;
   }
-  void calcSalary() {}
+  void calcSalary();
 }
 
 class FullTimeEmp extends Employee {
