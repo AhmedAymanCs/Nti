@@ -14,5 +14,10 @@ mixin TrackNumberOfSurgeries {
 }
 
 class Surgeon extends Doctor with PerformSurgery, TrackNumberOfSurgeries {
-  Surgeon(super.id, super.name, super.specialization, super.patients);
+  Surgeon({
+    required super.id,
+    required super.name,
+    required super.specialization,
+    super.patients,
+  });
 }

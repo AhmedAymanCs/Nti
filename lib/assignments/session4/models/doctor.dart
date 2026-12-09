@@ -3,12 +3,22 @@ import 'package:dart_package_1/assignments/session4/models/patient.dart';
 import 'package:dart_package_1/assignments/session4/core/print_info.dart';
 
 class Doctor implements PrintInfo {
-  int _id;
-  String _name;
-  Specialization _specialization;
-  List<Patient> _patients;
+  late int _id;
+  late String _name;
+  late Specialization _specialization;
+  late List<Patient> _patients;
 
-  Doctor(this._id, this._name, this._specialization, this._patients);
+  Doctor({
+    required int id,
+    required String name,
+    required Specialization specialization,
+    List<Patient> patients = const [],
+  }) {
+    _id = id;
+    _name = name;
+    _specialization = specialization;
+    _patients = patients;
+  }
 
   set setDocId(int id) {
     _id = id;
@@ -28,7 +38,7 @@ class Doctor implements PrintInfo {
 
   int get getDocId => _id;
   String get getDocName => _name;
-  Specialization get getDocspecialization => _specialization;
+  Specialization get getDocSpecialization => _specialization;
   List<Patient> get getDocPatient => _patients;
 
   @override

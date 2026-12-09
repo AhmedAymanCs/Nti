@@ -52,11 +52,36 @@ class HospitalData {
     final patients = getDummyPatients();
 
     return [
-      Doctor(1, 'Dr. Mohamed Samir', Specialization.cardiology, [
-        patients[0],
-        patients[2],
-      ]),
-      Doctor(2, 'Dr. Mona Adel', Specialization.pediatrics, [patients[1]]),
+      Doctor(
+        id: 1,
+        name: 'Dr. Mohamed Samir',
+        specialization: Specialization.cardiology,
+        patients: [patients[0], patients[2]],
+      ),
+      Doctor(
+        id: 2,
+        name: 'Dr. Mona Adel',
+        specialization: Specialization.pediatrics,
+        patients: [patients[1]],
+      ),
+      Doctor(
+        id: 3,
+        name: 'Dr. Youssef Hany',
+        specialization: Specialization.dentist,
+        patients: [patients[0]],
+      ),
+      Doctor(
+        id: 4,
+        name: 'Dr. Khaled Fathy',
+        specialization: Specialization.surgery,
+        patients: [patients[1], patients[2]],
+      ),
+      Doctor(
+        id: 5,
+        name: 'Dr. Nour Hamdy',
+        specialization: Specialization.orthopedics,
+        patients: [patients[2]],
+      ),
     ];
   }
 
@@ -64,11 +89,17 @@ class HospitalData {
     final patients = getDummyPatients();
 
     return [
-      Surgeon(10, 'Dr. Khaled Fathy', Specialization.surgery, [
-        patients[0],
-        patients[1],
-      ]),
-      Surgeon(11, 'Dr. Nour Hamdy', Specialization.orthopedics, []),
+      Surgeon(
+        id: 10,
+        name: 'Dr. Khaled Fathy',
+        specialization: Specialization.surgery,
+        patients: [patients[0], patients[1]],
+      ),
+      Surgeon(
+        id: 11,
+        name: 'Dr. Nour Hamdy',
+        specialization: Specialization.orthopedics,
+      ),
     ];
   }
 }
