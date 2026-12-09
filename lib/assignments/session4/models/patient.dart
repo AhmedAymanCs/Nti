@@ -36,4 +36,11 @@ class Patient implements PrintInfo {
   }
 }
 
-class MedicalHistory {}
+class MedicalHistory {
+  String diagnosis;
+  String treatment;
+  DateTime date;
+  bool isChronic;
+
+  MedicalHistory(this.diagnosis, this.treatment, this.date, this.isChronic);
+}
