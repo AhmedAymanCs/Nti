@@ -36,3 +36,5 @@ class Patient implements PrintInfo {
     );
   }
 }
+
+class MedicalHistory {}
