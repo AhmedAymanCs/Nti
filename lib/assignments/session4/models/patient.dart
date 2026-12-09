@@ -1,4 +1,3 @@
-import 'package:dart_package_1/assignments/session4/models/medical_history.dart';
 import 'package:dart_package_1/assignments/session4/core/print_info.dart';
 
 class Patient implements PrintInfo {
