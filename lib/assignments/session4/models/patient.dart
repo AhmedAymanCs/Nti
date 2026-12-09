@@ -58,4 +58,10 @@ class MedicalHistory {
   bool isChronic;
 
   MedicalHistory(this.diagnosis, this.treatment, this.date, this.isChronic);
+  @override
+  String toString() {
+    final d =
+        '${date.year}-${date.month.toString().padLeft(2, '0')}-${date.day.toString().padLeft(2, '0')}';
+    return '[$diagnosis | $treatment | $d | ${isChronic ? "Chronic" : "Not chronic"}]';
+  }
 }
