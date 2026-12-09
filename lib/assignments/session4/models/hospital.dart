@@ -1,23 +1,33 @@
 import 'package:dart_package_1/assignments/session4/models/doctor.dart';
 import 'package:dart_package_1/assignments/session4/models/patient.dart';
 import 'package:dart_package_1/assignments/session4/core/print_info.dart';
+import 'package:dart_package_1/assignments/session4/models/surgeon.dart';
 
 class Hospital implements PrintInfo {
   List<Patient> _patients;
   List<Doctor> _doctors;
+  List<Surgeon> _surgeon;
+  Hospital(this._doctors, this._patients, this._surgeon);
 
-  Hospital(this._doctors, this._patients);
+  set setDoctorsData(List<Doctor> doctors) {
+    _doctors = doctors;
+  }
+
+  set setSurgeonsData(List<Surgeon> surgeon) {
+    _surgeon = surgeon;
+  }
 
   set setDoctorsLibraryData(List<Doctor> doctors) {
     _doctors = doctors;
   }
 
-  set setPatientsLibraryData(List<Patient> patients) {
+  set setPatientsData(List<Patient> patients) {
     _patients = patients;
   }
 
-  List<Doctor> get getDoctorsLibraryData => _doctors;
-  List<Patient> get getPatientsLibraryData => _patients;
+  List<Doctor> get getDoctorsData => _doctors;
+  List<Patient> get getPatientsData => _patients;
+  List<Surgeon> get getSurgeonData => _surgeon;
 
   @override
   void printInfo() {
