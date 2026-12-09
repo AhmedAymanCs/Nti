@@ -1,44 +1,44 @@
-import 'package:dart_package_1/assignments/session3/library_system_mangment/system_managment/data.dart';
 import 'package:dart_package_1/assignments/session3/library_system_mangment/models/book.dart';
 import 'package:dart_package_1/assignments/session3/library_system_mangment/models/users.dart';
+import 'package:dart_package_1/assignments/session3/library_system_mangment/system_managment/data.dart';
 
 class SystemManagment {
   //Librarian Managment
-  Data librarianAddBook({
+  LibraryData librarianAddBook({
     required Librarian librarian,
-    required Data data,
+    required LibraryData LibraryData,
     required Book newBook,
   }) {
-    data.books = librarian.addBook(newBook, data.books);
-    return data;
+    LibraryData.books = librarian.addBook(newBook, LibraryData.books);
+    return LibraryData;
   }
 
-  Data librarianRemoveBook({
+  LibraryData librarianRemoveBook({
     required Librarian librarian,
-    required Data data,
+    required LibraryData LibraryData,
     required String title,
   }) {
-    data.books = librarian.removeBook(title, data.books);
-    return data;
+    LibraryData.books = librarian.removeBook(title, LibraryData.books);
+    return LibraryData;
   }
 
   //Student Managment
 
-  Data studentBorrowBook({
+  LibraryData studentBorrowBook({
     required Student student,
-    required Data data,
+    required LibraryData LibraryData,
     required String title,
   }) {
-    data.books = student.borrowBook(title, data.books);
-    return data;
+    LibraryData.books = student.borrowBook(title, LibraryData.books);
+    return LibraryData;
   }
 
-  Data studentReturnBook({
+  LibraryData studentReturnBook({
     required Student student,
-    required Data data,
+    required LibraryData LibraryData,
     required String title,
   }) {
-    data.books = student.returnBook(title, data.books);
-    return data;
+    LibraryData.books = student.returnBook(title, LibraryData.books);
+    return LibraryData;
   }
 }

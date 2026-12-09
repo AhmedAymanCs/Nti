@@ -11,18 +11,18 @@ class Report {
         .join(', ');
   }
 
-  // show full report of the library data including books, students, and users
-  void show(Data data, {bool showLibrarians = true}) {
+  // show full report of the library LibraryData including books, students, and users
+  void show(LibraryData LibraryData, {bool showLibrarians = true}) {
     // Display the report of the books
     print("\nBooks in the Library:");
-    for (Book book in data.books) {
+    for (Book book in LibraryData.books) {
       print(
         "Title: ${book.getTitle}, Author: ${book.getAuthor}, Year: ${book.year ?? 'Unkown'}, Available Copies: ${book.availableCopies == 0 ? 'Unkwon' : book.availableCopies}",
       );
     }
     // Display the report of the students
     print("\nStudents in the Library:");
-    for (Student student in data.students) {
+    for (Student student in LibraryData.students) {
       String borrowedBooksTitles = _getBorrowedBooksTitles(
         student.borrowedBooks,
       );
@@ -33,7 +33,7 @@ class Report {
     if (showLibrarians) {
       // Display the report of librarians
       print("\nLibrarians in the Library:");
-      for (Librarian user in data.librarian) {
+      for (Librarian user in LibraryData.librarian) {
         print("Name: ${user.name}, ID: ${user.id}");
       }
     }

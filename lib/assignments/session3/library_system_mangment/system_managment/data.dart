@@ -1,16 +1,17 @@
 import 'package:dart_package_1/assignments/session3/library_system_mangment/models/book.dart';
 import 'package:dart_package_1/assignments/session3/library_system_mangment/models/users.dart';
 
-class Data {
+class LibraryData {
   late List<Student> students;
   late List<Librarian> librarian;
   late List<Book> books;
-  Data() {
+  void libraryData() {
     books = getFakeBooks();
-    librarian = getLibrarianData();
-    students = getStudentData(books);
+    librarian = getLibrarianLibraryData();
+    students = getStudentLibraryData(books);
   }
-  //Data for students
+
+  //LibraryData for students
   Student? getStudentById(int id) {
     for (Student student in students) {
       if (student.id == id) {
@@ -21,7 +22,7 @@ class Data {
     return null;
   }
 
-  List<Student> getStudentData(List<Book> books) {
+  List<Student> getStudentLibraryData(List<Book> books) {
     return [
       Student('Alice', 1, [
         getBookByTitle('Clean Code', books),
@@ -41,7 +42,7 @@ class Data {
     ];
   }
 
-  //Data for librarians
+  //LibraryData for librarians
   Librarian? getLibrarianById(int id) {
     for (Librarian librarian in librarian) {
       if (librarian.id == id) {
@@ -52,11 +53,11 @@ class Data {
     return null;
   }
 
-  List<Librarian> getLibrarianData() {
+  List<Librarian> getLibrarianLibraryData() {
     return [Librarian('Librarian1', 1), Librarian('Librarian2', 2)];
   }
 
-  //Data for books
+  //LibraryData for books
   Book? getBookByTitle(String title, List<Book> books) {
     for (Book book in books) {
       if (book.getTitle == title) {

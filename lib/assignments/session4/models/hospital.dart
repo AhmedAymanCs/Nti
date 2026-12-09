@@ -8,16 +8,16 @@ class Hospital implements PrintInfo {
 
   Hospital(this._doctors, this._patients);
 
-  set setDoctorsData(List<Doctor> doctors) {
+  set setDoctorsLibraryData(List<Doctor> doctors) {
     _doctors = doctors;
   }
 
-  set setPatientsData(List<Patient> patients) {
+  set setPatientsLibraryData(List<Patient> patients) {
     _patients = patients;
   }
 
-  List<Doctor> get getDoctorsData => _doctors;
-  List<Patient> get getPatientsData => _patients;
+  List<Doctor> get getDoctorsLibraryData => _doctors;
+  List<Patient> get getPatientsLibraryData => _patients;
 
   @override
   void printInfo() {
